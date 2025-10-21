@@ -1,0 +1,4 @@
+name: k8s-grafana-loki-prometheus-quickstart
+runtime:
+  name: python
+description: Deploy Grafana, Loki & Prometheus on Minikube using custom manifests

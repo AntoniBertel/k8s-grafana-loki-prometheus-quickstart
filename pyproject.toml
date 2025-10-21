@@ -1,0 +1,15 @@
+[project]
+name = "grafana-minikube-pulumi"
+version = "0.1.0"
+description = "Pulumi stack that deploys Grafana to Minikube"
+requires-python = ">=3.10"
+dependencies = [
+  "pulumi>=3.119.0,<4",
+  "pulumi-kubernetes>=4.11.0,<5",
+  "PyYAML>=6.0.1,<7",
+  "requests>=2.32.0,<3"
+]
+
+[tool.uv]
+index-url = "https://pypi.org/simple"
+package = false
